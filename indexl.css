@@ -1,0 +1,23 @@
+p{
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+}
+h1{
+    font-weight: bold;
+    text-transform: uppercase;
+    border: 6px;
+    border-style: groov;
+    margin: 50px;
+    padding: 25px;
+}
+div{
+    height: 100px;
+    width: 200px;
+    background-color: yellow;
+    margin-bottom: 20px;
+}
+#one{
+    border:6px;
+    margin:50px;
+    padding:50px;
+}

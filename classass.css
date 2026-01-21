@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    text-align: center;
+    color: white;
+}
+button{
+    background-color: white;
+}
+table, th, td{
+    border: 5px;
+    border-collapse: collapse;
+    border: 1px solid white;
+    width: 90vw;
+    height: 40vh;
+    margin: 40px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    border: double;
+}
+body{
+    background-color: black;
+}
